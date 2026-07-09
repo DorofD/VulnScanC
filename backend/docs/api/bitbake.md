@@ -5,7 +5,7 @@
 ### `GET /bitbake`
 Retrieves Bitbake-related data.
 
-- **Auth**: Not explicitly marked in docs, but follows general pattern.
+- **Auth**: Not required (no `@jwt_required` decorator on route).
 
 **Query Params**:
 
@@ -37,7 +37,7 @@ Retrieves Bitbake-related data.
 ### `POST /bitbake`
 Performs Bitbake management actions.
 
-- **Auth**: Not explicitly marked in docs, but follows general pattern.
+- **Auth**: Not required (no `@jwt_required` decorator on route).
 
 **Request Formats**:
 

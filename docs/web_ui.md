@@ -9,4 +9,7 @@
 - [Svacer](../docs/ui_instructions/svacer.md)  
 - [Dependency-Track](../docs/ui_instructions/dt.md)  
 - [Sarif](../docs/ui_instructions/sarif.md)  
+- [Logs](../docs/ui_instructions/logs.md)  
+- [Binary](../docs/ui_instructions/binary.md)  
+- [AI](../docs/ui_instructions/ai.md)  
 - [Администрирование](../docs/ui_instructions/administration.md)  

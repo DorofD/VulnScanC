@@ -25,6 +25,9 @@ The backend follows a layered architecture to decouple business logic from exter
   - `snapshots.py`: Snapshot management.
   - `svacer.py`: Svacer scan integration.
   - `users.py`: User management.
+  - `binary.py`: Executable module info and build.
+  - `search_data.py`: Receives search data from the executable module.
+  - `save_hashes.py`: Saves and processes component hashes; triggers OSV scans.
 - **`services/`**: Core business logic and orchestration. This layer is subdivided into:
   - `api_services/`: Orchestration for specific API modules (e.g., `projects`, `components`, `vulnerabilities`, `binary`, `component_comments`, `bdu`, `bitbake`, `dependency_track`, `licenses`, `logs`, `reports`, `sarif`, `snapshots`, `svacer`).
   - `ai_services/`: AI-driven logic, RAG, and LLM management.
