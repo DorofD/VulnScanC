@@ -66,7 +66,6 @@ export default function App() {
                         <Route path="/docs/ui_instructions/projects" element={<MarkdownViewer filePath="/docs/ui_instructions/projects.md" />} />
                         <Route path="/docs/ui_instructions/components" element={<MarkdownViewer filePath="/docs/ui_instructions/components.md" />} />
                         <Route path="/docs/ui_instructions/snapshots" element={<MarkdownViewer filePath="/docs/ui_instructions/snapshots.md" />} />
-                        <Route path="/docs/ui_instructions/svacer" element={<MarkdownViewer filePath="/docs/ui_instructions/svacer.md" />} />
                         <Route path="/docs/ui_instructions/administration" element={<MarkdownViewer filePath="/docs/ui_instructions/administration.md" />} />
                         <Route path="/docs/ui_instructions/bdu" element={<MarkdownViewer filePath="/docs/ui_instructions/bdu.md" />} />
                         <Route path="/docs/ui_instructions/bitbake" element={<MarkdownViewer filePath="/docs/ui_instructions/bitbake.md" />} />

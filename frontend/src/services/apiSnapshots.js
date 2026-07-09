@@ -1,7 +1,7 @@
 import { authFetch } from './authFetch';
 
 export async function apiGetProjectSnapshots(project_type, project_id) {
-    const response = await authFetch(`${process.env.BACKEND_URL}/snapshots?project_id=${project_id}&&project_type=${project_type}`, {
+    const response = await authFetch(`${process.env.BACKEND_URL}/snapshots?project_id=${project_id}&project_type=${project_type}`, {
         method: 'GET',
     })
     const snapshots = await response.json()
