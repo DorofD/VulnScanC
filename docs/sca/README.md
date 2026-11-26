@@ -36,6 +36,10 @@
 | `compliance/00_analysis_vulnscanc.md` | Развёрнутый технический аудит VulnScanC: сильные стороны, архитектура, дефекты, оценки |
 | `compliance/01_requirement_matrix.md` | Матрица «требование → что требует → как реализовано → статус → доказательство» |
 | `compliance/02_gaps_and_risks.md` | Приоритизированные пробелы и риски, связь с требованиями, что делать в первую очередь |
+| `recommendations/00_report.md` | Объёмный отчёт: целевая архитектура, P0/P1/P2-изменения, карта файлов, дорожная карта, критерии приёмки |
+| `recommendations/01_edk2_evidence_model.md` | EDK2/AMI: DSC/INF/DEC, AsBuilt INF, build report, `.gitmodules`, граф module → library instance → repo |
+| `recommendations/02_data_model_and_quality_gate.md` | Целевая схема БД, дедупликация, aliases, confidence, snapshot, policy, SARIF |
+| `recommendations/03_acceptance_tests.md` | План unit/integration/golden/regression/negative/security/performance-тестов и метрики |
 | `references/README.md` | Провенанс первичных документов и правила цитирования |
 
 Первичные документы лежат в `docs/references/` (PDF и извлечённый текст). Это исходные материалы, а не производные выводы.
@@ -160,3 +164,14 @@
 - `docs/references/fstec_info_message_2026-05-28.pdf` / `.txt`
 
 Правила цитирования и провенанс — в `references/README.md`.
+
+## 11. Рекомендации по развитию
+
+Детальный отчёт и производные документы:
+
+- `recommendations/00_report.md` — главный отчёт: почему VulnScanC должен остаться нишевым C/C++-сканером, но стать evidence-first; P0/P1/P2, карта файлов, дорожная карта, риски.
+- `recommendations/01_edk2_evidence_model.md` — модель доказательств EDK2/AMI: build report (`-Y LIBRARY,DEPEX,MODULE`), AsBuilt INF (`## @ LIB_INSTANCES`), DSC/INF/DEC, `.gitmodules`, host tools vs firmware, граф и PURL.
+- `recommendations/02_data_model_and_quality_gate.md` — миграция `full_data` в JSONB, уникальные ключи, дедупликация по `(component_id, vuln_key)`, aliases, confidence, immutable snapshots, policy, SARIF.
+- `recommendations/03_acceptance_tests.md` — тестовый план и критерии приёмки.
+
+**Главный вывод рекомендаций:** ближайший шаг — P0-2 (целостность данных) + P0-1 (рабочий CycloneDX). Без этого остальные улучшения будут строиться на непроверенных данных и не дадут воспроизводимого SCA-артефакта.
